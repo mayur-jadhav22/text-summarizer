@@ -6,7 +6,7 @@ STOPWORDS = set("a an and are as at be by for from has have in is it its of on o
 
 
 def split_sentences(text: str) -> list[str]:
-    return [part.strip() for part in re.split(r"(?<=[.!?])\\s+", text.strip()) if part.strip()]
+    return [part.strip() for part in re.split(r"(?<=[.!?])\s+", text.strip()) if part.strip()]
 
 
 def summarize_extractive(text: str, num_sentences: int = 3) -> str:
